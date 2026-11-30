@@ -1,7 +1,7 @@
 .. _changelog-r147:
 
 **************************
-2026 Release December 2nd
+2026 Release December 1st
 **************************
 
 This release is big, with several major updates and features, as well as a long list of minor improvements, enhancements and fixes across the board.
@@ -50,6 +50,8 @@ Editors pick the products for an article from a list loaded from the |ProjectNam
 
 The plugin requires WordPress 5.6 or newer, PHP 8.0 or newer and HTTPS. 
 It is not yet available in the WordPress.org plugin directory; instead, an installable ``infosub.zip`` is attached to the v0.1.0 release on GitHub at https://github.com/infosoftas/info-subscription-wordpress. The plugin is licensed under the MIT licence.
+
+For now it is unsupported and a proof-of-concept only. Feedback and usage will determine its future development and improvements.
 
 JavaScript/Standalone Soft-Access Plugin
 ----------------------------------------
