@@ -52,7 +52,7 @@ The following as quick list of the journeys, details are available in the follow
     .. image:: /_images/checkout/order_journey.png
         :align: center
         :alt: Checkout payment selection with Vipps selected and subscription summary with minimal friction
-        :scale: 60%
+        :width: 768px
 
 #. Order with Address and Personal Information (``order-address``)
 
@@ -69,7 +69,7 @@ The following as quick list of the journeys, details are available in the follow
     .. image:: /_images/checkout/order-address_journey.png
         :align: center
         :alt: Personal Info and Address order journey interface with email payment selected
-        :scale: 60%
+        :width: 768px
 
 #. Trial with Address and Personal Information (``order-address-trial``)
 
@@ -99,7 +99,7 @@ The following as quick list of the journeys, details are available in the follow
         .. image:: /_images/checkout/order-businesss_journey_combined.jpeg
             :align: center
             :alt: Business to Business order journey with company details and organization-number lookup.
-            :scale: 60%
+            :width: 1536px
 
 The journey parameter ensures the correct workflow is invoked, streamlining the process to match the needs of your specific subscription model.
 
@@ -157,7 +157,7 @@ Each journey can be further customized with the following settings:
 .. image:: /_images/checkout/ingress_example.png
     :align: center
     :alt: Checkout introduction, selected subscription and total
-    :scale: 60%
+    :width: 768px
 
 * ``PaymentMethods``: Specifies the payment methods available to users during the checkout process (e.g., CreditCard, Vipps, Invoice and Email).
 
@@ -166,7 +166,7 @@ Each journey can be further customized with the following settings:
 .. image:: /_images/checkout/paymentmethod_example.png
     :align: center
     :alt: Checkout payment selection with Vipps, card, invoice, email
-    :scale: 60%
+    :width: 768px
 
 * ``TermsUrl``: The URL pointing to the terms and conditions for the subscription.
 * ``OrganizationId``: Specifies the default organization ID used for the order if not provided with the Subscription Plan Id.
